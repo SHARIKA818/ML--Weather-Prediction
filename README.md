@@ -15,11 +15,9 @@ Split the data into training and testing sets.
 Train Random Forest models for temperature, PM2.5, and energy.
 Predict the outputs and calculate MAE, RMSE, and R².
 # Program:
-/*
 Program to implement the Random Forest Algorithm to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data.
-Developed by: SHARIKA R
-RegisterNumber:  212223230204
-*/
+# Developed by: SHARIKA R
+# RegisterNumber:  212223230204
 ```
 import pandas as pd
 import numpy as np
